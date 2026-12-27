@@ -4,6 +4,18 @@
 
 Experimental fix for ghosting when scrolling phone chats. The DLL requests Ray Reconstruction preset F for the entire game using two process-local environment variables. Lighting and reflections may change. One test with Lucia’s chat showed less ghosting. The log confirmed E to F at the same resolution. Performance impact is unverified.
 
+## Phone chat scrolling / Desplazamiento del chat
+
+| Before / Antes · RR E | After / Después · RR F |
+| --- | --- |
+| [![Overlapping text while scrolling](docs/before.png)](docs/before.png) | [![Clearer text while scrolling](docs/after.png)](docs/after.png) |
+
+The text leaves fewer trails in the second capture. Frame Generation is also active at 3× in that shot. These screenshots illustrate the visual change.
+
+En la segunda captura se ven menos estelas al desplazar los mensajes. También está activa la generación de fotogramas 3×. Las imágenes ilustran el cambio visual.
+
+## Installation
+
 1. Close the game, extract the ZIP and run Instalar.cmd. Enter the absolute LMB folder path without quotes. The installer checks the runtime and DLL hashes.
 2. Enable native mods and DLSS Ray Reconstruction. Play, then run Verificar.cmd with the same path. Look for “Mod loaded” and preset F (6) in the latest session.
 3. To revert, close the game and run Desactivar.cmd with the same path. To uninstall, also remove mods/LMBPhoneRR.dll.
