@@ -20,6 +20,10 @@ En la segunda captura se ven menos estelas al desplazar los mensajes. También e
 2. Enable native mods and DLSS Ray Reconstruction. Play, then run Verificar.cmd with the same path. Look for “Mod loaded” and preset F (6) in the latest session.
 3. To revert, close the game and run Desactivar.cmd with the same path. To uninstall, also remove mods/LMBPhoneRR.dll.
 
+**LMB launcher / Lanzador de LMB**
+
+![LMBPhoneRR.dll enabled in the Mods tab / LMBPhoneRR.dll activada en la pestaña Mods](docs/launcher.png)
+
 ## Español
 
 El mod solicita el perfil F de Ray Reconstruction para todo el juego. En una prueba redujo las estelas al desplazar el chat de Lucía. Puede cambiar la iluminación y los reflejos. El impacto en FPS sigue sin determinarse.
