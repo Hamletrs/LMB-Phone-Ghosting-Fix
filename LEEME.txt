@@ -1,0 +1,1 @@
+See README.md for installation, verification and removal. / Consulta README.md para instalar, verificar y desactivar.
