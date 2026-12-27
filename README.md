@@ -1,6 +1,6 @@
-# LMB Phone RR
+# LMB Phone Ghosting Fix — DLSS Ray Reconstruction Preset F
 
-[Download v0.1.0](https://github.com/Hamletrs/LMB-Phone-RR/releases/tag/v0.1.0) · Windows x64 · Larp More Better 0.9.1
+[Download v0.1.0](https://github.com/Hamletrs/LMB-Phone-Ghosting-Fix/releases/tag/v0.1.0) · Windows x64 · Larp More Better 0.9.1
 
 Experimental fix for ghosting when scrolling phone chats. The DLL requests Ray Reconstruction preset F for the entire game using two process-local environment variables. Lighting and reflections may change. One test with Lucia’s chat showed less ghosting. The log confirmed E to F at the same resolution. Performance impact is unverified.
 
